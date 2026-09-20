@@ -105,3 +105,7 @@ If you need a commercial license that lifts the competing-service restriction ea
 ## Acknowledgements
 
 Built on top of [Astro](https://astro.build), [Axum](https://github.com/tokio-rs/axum), [React](https://react.dev), [shadcn/ui](https://ui.shadcn.com), and many other open-source projects. Thank you.
+
+---
+
+Built by [Sycode](https://sycode.fr) — freelance SaaS developer.
